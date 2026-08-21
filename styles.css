@@ -1,0 +1,47 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 30px 8%;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-size: 80px;
+    font-weight: normal;
+    margin: 0;
+}
+
+p {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+hr {
+    width: 230px;
+    margin-left: 0;
+    margin-top: 15px;
+}
+
+.buttons {
+    display: flex;
+    gap: 19px;
+    margin-top: 45px;
+}
+
+button {
+    width: 180px;
+    height: 45px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#clear {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+
+#error {
+    color: red;
+    font-size: 18px;
+}
